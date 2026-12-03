@@ -2,7 +2,7 @@
 
 I work across marketing, operations, and AI. I build websites, tools, and practical systems that help people put an idea to work.
 
-I’m currently a **Digital & Growth Marketing Manager** contracting with **Namron Health**. On the side, I’m building small AI projects to learn how to create different income streams.
+I’m a contract **Digital & Growth Marketing Manager** at **Namron Hospitality**. I also run [Pioneras en IA](https://pionerasenia.com/) and [The Harmony Labs](https://www.theharmonylabs.com/), and I test how small AI projects can earn money.
 
 ## Projects
 
