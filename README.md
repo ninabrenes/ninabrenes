@@ -2,7 +2,7 @@
 
 I work across marketing, operations, and AI. I build websites, tools, and practical systems that help people put an idea to work.
 
-I’m a contractor **Digital & Growth Marketing Manager** at **Namron Hospitality**. I also run [Pioneras en IA](https://pionerasenia.com/) and [The Harmony Labs](https://www.theharmonylabs.com/), and I test how small projects can earn money.
+I’m a contractor as a **Digital & Growth Marketing Manager** at **Namron Hospitality**. I also run [Pioneras en IA](https://pionerasenia.com/) and [The Harmony Labs](https://www.theharmonylabs.com/), and I test how small projects can earn money.
 
 ## Featured projects
 
